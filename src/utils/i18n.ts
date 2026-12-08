@@ -50,7 +50,7 @@ export const translations = {
       title: "Ferramentas de Intenção",
       view_all: "Ver coleção completa",
       page_title: "Coleção completa",
-      page_desc: "Sabonetes artesanais, combos e sessões terapêuticas para levar o ritual de cuidado para o seu dia a dia.",
+      page_desc: "Sabonetes artesanais e combos para levar o ritual de cuidado para o seu dia a dia.",
       page_cta: "Falar com a Daiane",
       sabonetes: {
         title: "Sabonetes Energéticos",
@@ -61,16 +61,6 @@ export const translations = {
         title: "Combo 4 Sabonetes",
         desc: "Quatro sabonetes energéticos à escolha com desconto especial. Presente perfeito — para você ou para presentear.",
         badge: "MAIS PEDIDO"
-      },
-      oraculo: {
-        title: "Leitura de Oráculo / Cabala Terapêutica",
-        desc: "Sessão individual de leitura com análise do momento atual, identificação de bloqueios e orientação para o próximo ciclo. Online ou presencial.",
-        badge: "Sabedoria"
-      },
-      banhoterapia: {
-        title: "Banhoterapia + Limpeza Completa",
-        desc: "Protocolo intensivo com banhoterapia, limpeza espiritual e energética completa. Inclui 21 dias de acompanhamento após o processo.",
-        badge: "Intensivo"
       },
       banhos: { title: "Banhos de Ervas", desc: "Misturas ancestrais para infusão." },
       oleos: { title: "Óleos Essenciais", desc: "Blends exclusivos para meditação e foco.", badge: "Foco" },
@@ -83,19 +73,6 @@ export const translations = {
       desc_desktop: "Sessões individuais focadas no equilíbrio energético e autoconhecimento profundo.",
       desc_mobile: "Práticas ancestrais para o homem moderno.",
       book_btn: "Agendar Consultoria",
-      reiki: {
-        title: "Reiki Usui",
-        desc: "Harmonização dos chakras e redução profunda do estresse através da imposição de mãos. Promove calma profunda e clareza mental.",
-        price: "CHF 150",
-        duration: "60 min",
-        badge: "Energia"
-      },
-      cabala: {
-        title: "Leitura de Cabala",
-        desc: "Um mapa para entender sua missão de alma e os desafios de crescimento pessoal.",
-        price: "CHF 150",
-        badge: "Sabedoria"
-      },
       radionica: {
         title: "Mesa Radiônica",
         desc: "Sessão individual conduzida com a mesa radiônica, personalizada de acordo com as necessidades do seu momento.",
@@ -105,65 +82,9 @@ export const translations = {
         image_alt: "Pêndulo sobre uma mesa radiônica durante uma sessão."
       }
     },
-    programa: {
-      tagline: "Acompanhamento Completo",
-      title: "Programa Luz e Essência",
-      subtitle: "Um programa completo de 4 sessões para quem quer um acompanhamento real, personalizado e contínuo — não apenas uma sessão isolada.",
-      incluido_titulo: "O que está incluído",
-      incluido_grupos: [
-        {
-          label: "Diagnóstico e abertura",
-          icon: "search",
-          items: [
-            "Entrevista inicial de 30 minutos por vídeo (antes da 1ª sessão)",
-            "Anamnese terapêutica completa",
-            "Abertura da Cabala Terapêutica para compreensão do seu momento"
-          ]
-        },
-        {
-          label: "Sessões e acompanhamento",
-          icon: "spa",
-          items: [
-            "4 Sessões de Reiki Terapêutico",
-            "Aromaterapia personalizada em todas as sessões",
-            "Técnicas de PNL (Programação Neurolinguística)",
-            "Terapia guiada para fortalecimento emocional",
-            "Acompanhamento durante todo o período do programa"
-          ]
-        }
-      ],
-      flag_principal: "Produto principal",
-      investimento_titulo: "Investimento",
-      inv_economia: "Economiza CHF 100",
-      inv_avulsa: "Valor por sessão avulsa: CHF 150",
-      inv_total: "Valor total (4 sessões): CHF 600",
-      inv_total_valor: "CHF 600",
-      inv_programa: "CHF 500",
-      inv_programa_label: "Valor especial do programa completo",
-      inv_sessao: "Cada sessão no programa: CHF 125",
-      inv_sessao_curta: "CHF 125 por sessão",
-      inv_cmp_avulsa: "Avulsa",
-      inv_cmp_programa: "No programa",
-      inv_cmp_avulsa_valor: "CHF 150 / sessão",
-      trust_sessoes: "4 sessões",
-      trust_acomp: "Acompanhamento contínuo",
-      pagamento_titulo: "Formas de pagamento",
-      pagamento: ["CHF 500 à vista no início do programa", "2 parcelas de CHF 250 (mediante acordo prévio)"],
-      cta: "Quero começar o Programa",
-      cronograma_titulo: "Cronograma sugerido",
-      cronograma_obs: "O cronograma é exibido como sugestão visual — as datas são combinadas individualmente com cada cliente.",
-      sessoes: [
-        { titulo: "Sessão 1", desc: "Avaliação, abertura do processo terapêutico e início do tratamento", icon: "psychology" },
-        { titulo: "Sessão 2", desc: "Limpeza energética e fortalecimento emocional com Reiki", icon: "auto_awesome" },
-        { titulo: "Sessão 3", desc: "Reequilíbrio energético e reprogramação mental com Reiki", icon: "balance" },
-        { titulo: "Sessão 4", desc: "Harmonização, integração e encerramento do primeiro ciclo", icon: "spa" }
-      ]
-    },
     local: {
       tagline: "Onde nos encontrar",
       title: "Onde nos encontrar",
-      presencial_titulo: "Atendimento presencial",
-      presencial: "Espaço Essência Coiffeur, Dübendorf — Suíça",
       online_titulo: "Atendimento online",
       online: "Disponível para qualquer localidade via videochamada",
       domicilio_titulo: "Atendimento em domicílio",
@@ -201,9 +122,7 @@ export const translations = {
       title: "O que dizem sobre nós",
       subtitle: "Histórias reais de quem se permitiu pausar.",
       items: [
-        { quote: "A sessão de Reiki com a Daiane mudou minha perspectiva sobre o estresse diário. Sinto-me renovada e com muito mais clareza." },
-        { quote: "Os sabonetes energéticos são um ritual sagrado para mim agora. A qualidade das ervas é visível em cada detalhe." },
-        { quote: "A leitura de Cabala foi um divisor de águas. Consegui entender padrões que me travavam há anos." }
+        { quote: "Os sabonetes energéticos são um ritual sagrado para mim agora. A qualidade das ervas é visível em cada detalhe." }
       ]
     },
     cta: {
@@ -215,15 +134,15 @@ export const translations = {
     },
     checkout: {
       title: "Iniciar minha jornada com a Daiane",
-      description: "Preencha abaixo para entrar em contato. A Daiane responde dentro de 24 horas para combinar os detalhes da sua sessão ou programa.",
+      description: "Preencha abaixo para entrar em contato. A Daiane responde dentro de 24 horas para combinar os detalhes da sua sessão.",
       form_name: "Nome completo",
       form_name_ph: "Seu nome",
       form_contact: "WhatsApp ou e-mail",
       form_contact_ph: "Para a Daiane entrar em contato e confirmar",
       form_subject: "O que você está buscando?",
-      form_subjects: ["Programa Luz e Essência (4 sessões)", "Sessão avulsa de Reiki", "Mesa Radiônica", "Leitura de Oráculo / Cabala", "Banhoterapia + Limpeza", "Produtos", "Tenho dúvidas, quero conversar"],
+      form_subjects: ["Mesa Radiônica", "Produtos", "Tenho dúvidas, quero conversar"],
       form_preference: "Preferência de atendimento",
-      form_preferences: ["Presencial (Dübendorf)", "Online", "Em domicílio", "Sem preferência"],
+      form_preferences: ["Online", "Em domicílio", "Sem preferência"],
       form_message: "Mensagem (opcional)",
       form_message_ph: "Conte um pouco sobre o que você está vivendo ou o que busca no atendimento",
       submit_btn: "Enviar minha solicitação",
@@ -290,7 +209,7 @@ export const translations = {
       title: "Ferramentas de Intenção",
       view_all: "Ver coleção completa",
       page_title: "Coleção completa",
-      page_desc: "Sabonetes artesanais, combos e sessões terapêuticas para integrar o ritual de cuidado no seu dia a dia.",
+      page_desc: "Sabonetes artesanais e combos para integrar o ritual de cuidado no seu dia a dia.",
       page_cta: "Falar com a Daiane",
       sabonetes: {
         title: "Sabonetes Energéticos",
@@ -301,16 +220,6 @@ export const translations = {
         title: "Combo 4 Sabonetes",
         desc: "Quatro sabonetes energéticos à escolha com desconto especial. Presente perfeito — para si ou para oferecer.",
         badge: "MAIS PEDIDO"
-      },
-      oraculo: {
-        title: "Leitura de Oráculo / Cabala Terapêutica",
-        desc: "Sessão individual de leitura com análise do momento atual, identificação de bloqueios e orientação para o próximo ciclo. Online ou presencial.",
-        badge: "Sabedoria"
-      },
-      banhoterapia: {
-        title: "Banhoterapia + Limpeza Completa",
-        desc: "Protocolo intensivo com banhoterapia, limpeza espiritual e energética completa. Inclui 21 dias de acompanhamento após o processo.",
-        badge: "Intensivo"
       },
       banhos: { title: "Banhos de Ervas", desc: "Misturas ancestrais para infusão." },
       oleos: { title: "Óleos Essenciais", desc: "Blends exclusivos para meditação e foco.", badge: "Foco" },
@@ -323,19 +232,6 @@ export const translations = {
       desc_desktop: "Sessões individuais focadas no equilíbrio energético e autoconhecimento profundo.",
       desc_mobile: "Práticas ancestrais para o homem moderno.",
       book_btn: "Agendar Consulta",
-      reiki: {
-        title: "Reiki Usui",
-        desc: "Harmonização dos chakras e redução profunda do stresse através da imposição de mãos. Promove calma profunda e clareia mental.",
-        price: "CHF 150",
-        duration: "60 min",
-        badge: "Energia"
-      },
-      cabala: {
-        title: "Leitura de Cabala",
-        desc: "Um mapa para entender a sua missão de alma e os desafios de crescimento pessoal.",
-        price: "CHF 150",
-        badge: "Sabedoria"
-      },
       radionica: {
         title: "Mesa Radiônica",
         desc: "Sessão individual conduzida com a mesa radiônica, personalizada de acordo com as necessidades do seu momento.",
@@ -345,65 +241,9 @@ export const translations = {
         image_alt: "Pêndulo sobre uma mesa radiônica durante uma sessão."
       }
     },
-    programa: {
-      tagline: "Acompanhamento Completo",
-      title: "Programa Luz e Essência",
-      subtitle: "Um programa completo de 4 sessões para quem quer um acompanhamento real, personalizado e contínuo — não apenas uma sessão isolada.",
-      incluido_titulo: "O que está incluído",
-      incluido_grupos: [
-        {
-          label: "Diagnóstico e abertura",
-          icon: "search",
-          items: [
-            "Entrevista inicial de 30 minutos por vídeo (antes da 1ª sessão)",
-            "Anamnese terapêutica completa",
-            "Abertura da Cabala Terapêutica para compreensão do seu momento"
-          ]
-        },
-        {
-          label: "Sessões e acompanhamento",
-          icon: "spa",
-          items: [
-            "4 Sessões de Reiki Terapêutico",
-            "Aromaterapia personalizada em todas as sessões",
-            "Técnicas de PNL (Programação Neurolinguística)",
-            "Terapia guiada para fortalecimento emocional",
-            "Acompanhamento durante todo o período do programa"
-          ]
-        }
-      ],
-      flag_principal: "Produto principal",
-      investimento_titulo: "Investimento",
-      inv_economia: "Poupa CHF 100",
-      inv_avulsa: "Valor por sessão avulsa: CHF 150",
-      inv_total: "Valor total (4 sessões): CHF 600",
-      inv_total_valor: "CHF 600",
-      inv_programa: "CHF 500",
-      inv_programa_label: "Valor especial do programa completo",
-      inv_sessao: "Cada sessão no programa: CHF 125",
-      inv_sessao_curta: "CHF 125 por sessão",
-      inv_cmp_avulsa: "Avulsa",
-      inv_cmp_programa: "No programa",
-      inv_cmp_avulsa_valor: "CHF 150 / sessão",
-      trust_sessoes: "4 sessões",
-      trust_acomp: "Acompanhamento contínuo",
-      pagamento_titulo: "Formas de pagamento",
-      pagamento: ["CHF 500 à vista no início do programa", "2 parcelas de CHF 250 (mediante acordo prévio)"],
-      cta: "Quero começar o Programa",
-      cronograma_titulo: "Cronograma sugerido",
-      cronograma_obs: "O cronograma é exibido como sugestão visual — as datas são combinadas individualmente com cada cliente.",
-      sessoes: [
-        { titulo: "Sessão 1", desc: "Avaliação, abertura do processo terapêutico e início do tratamento", icon: "psychology" },
-        { titulo: "Sessão 2", desc: "Limpeza energética e fortalecimento emocional com Reiki", icon: "auto_awesome" },
-        { titulo: "Sessão 3", desc: "Reequilíbrio energético e reprogramação mental com Reiki", icon: "balance" },
-        { titulo: "Sessão 4", desc: "Harmonização, integração e encerramento do primeiro ciclo", icon: "spa" }
-      ]
-    },
     local: {
       tagline: "Onde nos encontrar",
       title: "Onde nos encontrar",
-      presencial_titulo: "Atendimento presencial",
-      presencial: "Espaço Essência Coiffeur, Dübendorf — Suíça",
       online_titulo: "Atendimento online",
       online: "Disponível para qualquer localidade via videochamada",
       domicilio_titulo: "Atendimento em domicílio",
@@ -441,9 +281,7 @@ export const translations = {
       title: "O que dizem sobre nós",
       subtitle: "Histórias reais de quem se permitiu uma pausa.",
       items: [
-        { quote: "A sessão de Reiki com a Daiane mudou a minha perspetiva sobre o stresse diário. Sinto-me renovada e com muito mais clareia." },
-        { quote: "Os sabonetes energéticos são um ritual sagrado para mim agora. A qualidade das ervas é visível em cada detalhe." },
-        { quote: "A leitura de Cabala foi um divisor de águas. Consegui entender padrões que me bloqueavam há anos." }
+        { quote: "Os sabonetes energéticos são um ritual sagrado para mim agora. A qualidade das ervas é visível em cada detalhe." }
       ]
     },
     cta: {
@@ -455,15 +293,15 @@ export const translations = {
     },
     checkout: {
       title: "Iniciar a minha jornada com a Daiane",
-      description: "Preencha abaixo para entrar em contacto. A Daiane responde dentro de 24 horas para combinar os detalhes da sua sessão ou programa.",
+      description: "Preencha abaixo para entrar em contacto. A Daiane responde dentro de 24 horas para combinar os detalhes da sua sessão.",
       form_name: "Nome completo",
       form_name_ph: "O seu nome",
       form_contact: "WhatsApp ou e-mail",
       form_contact_ph: "Para a Daiane entrar em contacto e confirmar",
       form_subject: "O que está à procura?",
-      form_subjects: ["Programa Luz e Essência (4 sessões)", "Sessão avulsa de Reiki", "Mesa Radiônica", "Leitura de Oráculo / Cabala", "Banhoterapia + Limpeza", "Produtos", "Tenho dúvidas, quero conversar"],
+      form_subjects: ["Mesa Radiônica", "Produtos", "Tenho dúvidas, quero conversar"],
       form_preference: "Preferência de atendimento",
-      form_preferences: ["Presencial (Dübendorf)", "Online", "Em domicílio", "Sem preferência"],
+      form_preferences: ["Online", "Em domicílio", "Sem preferência"],
       form_message: "Mensagem (opcional)",
       form_message_ph: "Conte um pouco sobre o que está a viver ou o que procura no atendimento",
       submit_btn: "Enviar a minha solicitação",
@@ -530,7 +368,7 @@ export const translations = {
       title: "Werkzeuge der Absicht",
       view_all: "Vollständige Kollektion ansehen",
       page_title: "Vollständige Kollektion",
-      page_desc: "Handgemachte Seifen, Sets und therapeutische Sitzungen für Ihr tägliches Ritual der Selbstfürsorge.",
+      page_desc: "Handgemachte Seifen und Sets für Ihr tägliches Ritual der Selbstfürsorge.",
       page_cta: "Daiane kontaktieren",
       sabonetes: {
         title: "Energetische Seifen",
@@ -541,16 +379,6 @@ export const translations = {
         title: "Set 4 Seifen",
         desc: "Vier energetische Seifen nach Wahl mit Sonder rabatt. Perfektes Geschenk — für sich selbst oder zum Verschenken.",
         badge: "AM BELIEBTESTEN"
-      },
-      oraculo: {
-        title: "Orakel-Lesung / Therapeutische Kabbala",
-        desc: "Einzelsitzung mit Lesung, Analyse des aktuellen Moments, Erkennung von Blockaden und Orientierung für den nächsten Zyklus. Online oder vor Ort.",
-        badge: "Weisheit"
-      },
-      banhoterapia: {
-        title: "Badetherapie + Vollständige Reinigung",
-        desc: "Intensives Protokoll mit Badetherapie, vollständiger spiritueller und energetischer Reinigung. Umfasst 21 Tage Begleitung nach dem Prozess.",
-        badge: "Intensiv"
       },
       banhos: { title: "Kräuterbäder", desc: "Traditionelle Mischungen zum Aufgiessen." },
       oleos: { title: "Ätherische Öle", desc: "Exklusive Blends für Meditation und Fokus.", badge: "Fokus" },
@@ -563,19 +391,6 @@ export const translations = {
       desc_desktop: "Einzelsitzungen mit Fokus auf energetisches Gleichgewicht und tiefe Selbsterkenntnis.",
       desc_mobile: "Traditionelle Praktiken für den modernen Menschen.",
       book_btn: "Beratung buchen",
-      reiki: {
-        title: "Reiki Usui",
-        desc: "Chakra-Harmonisierung und tiefe Stresslinderung durch Handauflegen. Fördert tiefe Ruhe und mentale Klarheit.",
-        price: "CHF 150",
-        duration: "60 min",
-        badge: "Energie"
-      },
-      cabala: {
-        title: "Kabbala-Lesung",
-        desc: "Ein Wegweiser, um Ihre Seelenmission und die Herausforderungen des persönlichen Wachstums zu verstehen.",
-        price: "CHF 150",
-        badge: "Weisheit"
-      },
       radionica: {
         title: "Radionischer Tisch",
         desc: "Individuelle Sitzung mit dem radionischen Tisch, abgestimmt auf die Bedürfnisse Ihres aktuellen Lebensmoments.",
@@ -585,65 +400,9 @@ export const translations = {
         image_alt: "Pendel über einem radionischen Tisch während einer Sitzung."
       }
     },
-    programa: {
-      tagline: "Vollständige Begleitung",
-      title: "Programm Licht und Essenz",
-      subtitle: "Ein vollständiges Programm von 4 Sitzungen für alle, die eine echte, personalisierte und kontinuierliche Begleitung möchten — nicht nur eine einzelne Sitzung.",
-      incluido_titulo: "Was inbegriffen ist",
-      incluido_grupos: [
-        {
-          label: "Diagnose und Einstieg",
-          icon: "search",
-          items: [
-            "Initiales 30-minütiges Videointerview (vor der 1. Sitzung)",
-            "Vollständige therapeutische Anamnese",
-            "Öffnung der Therapeutischen Kabbala zum Verständnis Ihres Moments"
-          ]
-        },
-        {
-          label: "Sitzungen und Begleitung",
-          icon: "spa",
-          items: [
-            "4 Sitzungen Therapeutisches Reiki",
-            "Personalisierte Aromatherapie in allen Sitzungen",
-            "NLP-Techniken (Neurolinguistische Programmierung)",
-            "Geleitete Therapie zur emotionalen Stärkung",
-            "Begleitung während des gesamten Programms"
-          ]
-        }
-      ],
-      flag_principal: "Hauptangebot",
-      investimento_titulo: "Investition",
-      inv_economia: "Sie sparen CHF 100",
-      inv_avulsa: "Wert pro Einzelsitzung: CHF 150",
-      inv_total: "Gesamtwert (4 Sitzungen): CHF 600",
-      inv_total_valor: "CHF 600",
-      inv_programa: "CHF 500",
-      inv_programa_label: "Sonderpreis für das komplette Programm",
-      inv_sessao: "Jede Sitzung im Programm: CHF 125",
-      inv_sessao_curta: "CHF 125 pro Sitzung",
-      inv_cmp_avulsa: "Einzeln",
-      inv_cmp_programa: "Im Programm",
-      inv_cmp_avulsa_valor: "CHF 150 / Sitzung",
-      trust_sessoes: "4 Sitzungen",
-      trust_acomp: "Begleitung laufend",
-      pagamento_titulo: "Zahlungsarten",
-      pagamento: ["CHF 500 bar bei Programmbeginn", "2 Raten zu CHF 250 (nach vorheriger Absprache)"],
-      cta: "Ich möchte das Programm beginnen",
-      cronograma_titulo: "Empfohlener Zeitplan",
-      cronograma_obs: "Der Zeitplan wird als visueller Vorschlag gezeigt — die Termine werden individuell mit jeder Kundin vereinbart.",
-      sessoes: [
-        { titulo: "Sitzung 1", desc: "Auswertung, Eröffnung des therapeutischen Prozesses und Beginn der Behandlung", icon: "psychology" },
-        { titulo: "Sitzung 2", desc: "Energetische Reinigung und emotionale Stärkung mit Reiki", icon: "auto_awesome" },
-        { titulo: "Sitzung 3", desc: "Energetisches Neu-Gleichgewicht und mentale Umprogrammierung mit Reiki", icon: "balance" },
-        { titulo: "Sitzung 4", desc: "Harmonisierung, Integration und Abschluss des ersten Zyklus", icon: "spa" }
-      ]
-    },
     local: {
       tagline: "Wo Sie uns finden",
       title: "Wo Sie uns finden",
-      presencial_titulo: "Persönliche Beratung",
-      presencial: "Espaço Essência Coiffeur, Dübendorf — Schweiz",
       online_titulo: "Online-Beratung",
       online: "Verfügbar für jeden Ort per Videoanruf",
       domicilio_titulo: "Hausbesuch",
@@ -681,9 +440,7 @@ export const translations = {
       title: "Was Kundinnen sagen",
       subtitle: "Echte Geschichten von Menschen, die innegehalten haben.",
       items: [
-        { quote: "Die Reiki-Sitzung mit Daiane hat meine Sichtweise auf den täglichen Stress verändert. Ich fühle mich wie neu geboren und habe viel mehr Klarheit." },
-        { quote: "Die energetischen Seifen sind jetzt ein heiliges Ritual für mich. Die Qualität der Kräuter ist in jedem Detail spürbar." },
-        { quote: "Die Kabbala-Lesung war ein Wendepunkt. Ich konnte Muster verstehen, die mich seit Jahren blockiert haben." }
+        { quote: "Die energetischen Seifen sind jetzt ein heiliges Ritual für mich. Die Qualität der Kräuter ist in jedem Detail spürbar." }
       ]
     },
     cta: {
@@ -695,15 +452,15 @@ export const translations = {
     },
     checkout: {
       title: "Meine Reise mit Daiane beginnen",
-      description: "Füllen Sie das Formular aus, um Kontakt aufzunehmen. Daiane antwortet innerhalb von 24 Stunden, um die Details Ihrer Sitzung oder Ihres Programms zu klären.",
+      description: "Füllen Sie das Formular aus, um Kontakt aufzunehmen. Daiane antwortet innerhalb von 24 Stunden, um die Details Ihrer Sitzung zu klären.",
       form_name: "Vollständiger Name",
       form_name_ph: "Ihr Name",
       form_contact: "WhatsApp oder E-Mail",
       form_contact_ph: "Damit Daiane Sie kontaktieren und bestätigen kann",
       form_subject: "Wonach suchen Sie?",
-      form_subjects: ["Programm Licht und Essenz (4 Sitzungen)", "Einzelne Reiki-Sitzung", "Radionischer Tisch", "Orakel-Lesung / Kabbala", "Badetherapie + Reinigung", "Produkte", "Ich habe Fragen, ich möchte sprechen"],
+      form_subjects: ["Radionischer Tisch", "Produkte", "Ich habe Fragen, ich möchte sprechen"],
       form_preference: "Bevorzugte Beratung",
-      form_preferences: ["Persönlich (Dübendorf)", "Online", "Hausbesuch", "Keine Präferenz"],
+      form_preferences: ["Online", "Hausbesuch", "Keine Präferenz"],
       form_message: "Nachricht (optional)",
       form_message_ph: "Erzählen Sie kurz, was Sie erleben oder im Beratungsgespräch suchen",
       submit_btn: "Meine Anfrage senden",
@@ -770,7 +527,7 @@ export const translations = {
       title: "Tools of Intention",
       view_all: "View full collection",
       page_title: "Full collection",
-      page_desc: "Handcrafted soaps, combos and therapeutic sessions to bring your care ritual into everyday life.",
+      page_desc: "Handcrafted soaps and combos to bring your care ritual into everyday life.",
       page_cta: "Talk to Daiane",
       sabonetes: {
         title: "Energetic Soaps",
@@ -781,16 +538,6 @@ export const translations = {
         title: "Combo 4 Soaps",
         desc: "Four energetic soaps of your choice with a special discount. The perfect gift — for yourself or to give.",
         badge: "MOST ORDERED"
-      },
-      oraculo: {
-        title: "Oracle Reading / Therapeutic Kabbalah",
-        desc: "Individual reading session with analysis of the current moment, identification of blocks and guidance for the next cycle. Online or in person.",
-        badge: "Wisdom"
-      },
-      banhoterapia: {
-        title: "Bath Therapy + Complete Cleansing",
-        desc: "Intensive protocol with bath therapy, complete spiritual and energetic cleansing. Includes 21 days of follow-up after the process.",
-        badge: "Intensive"
       },
       banhos: { title: "Herbal Baths", desc: "Ancestral blends for infusion." },
       oleos: { title: "Essential Oils", desc: "Exclusive blends for meditation and focus.", badge: "Focus" },
@@ -803,19 +550,6 @@ export const translations = {
       desc_desktop: "Individual sessions focused on energy balance and deep self-knowledge.",
       desc_mobile: "Ancestral practices for the modern human.",
       book_btn: "Book a Consultation",
-      reiki: {
-        title: "Reiki Usui",
-        desc: "Chakra harmonization and deep stress reduction through laying on of hands. Promotes deep calm and mental clarity.",
-        price: "CHF 150",
-        duration: "60 min",
-        badge: "Energy"
-      },
-      cabala: {
-        title: "Kabbalah Reading",
-        desc: "A map to understand your soul's mission and personal growth challenges.",
-        price: "CHF 150",
-        badge: "Wisdom"
-      },
       radionica: {
         title: "Radionic Table",
         desc: "An individual session using the radionic table, tailored to the needs of your present moment.",
@@ -825,65 +559,9 @@ export const translations = {
         image_alt: "Pendulum over a radionic table during a session."
       }
     },
-    programa: {
-      tagline: "Complete Accompaniment",
-      title: "Light and Essence Program",
-      subtitle: "A complete 4-session program for those who want real, personalized and continuous accompaniment — not just a single session.",
-      incluido_titulo: "What is included",
-      incluido_grupos: [
-        {
-          label: "Diagnosis and onboarding",
-          icon: "search",
-          items: [
-            "Initial 30-minute video interview (before the 1st session)",
-            "Complete therapeutic anamnesis",
-            "Opening of the Therapeutic Kabbalah to understand your moment"
-          ]
-        },
-        {
-          label: "Sessions and support",
-          icon: "spa",
-          items: [
-            "4 Therapeutic Reiki sessions",
-            "Personalized aromatherapy in all sessions",
-            "NLP techniques (Neuro-Linguistic Programming)",
-            "Guided therapy for emotional strengthening",
-            "Accompaniment throughout the program"
-          ]
-        }
-      ],
-      flag_principal: "Flagship program",
-      investimento_titulo: "Investment",
-      inv_economia: "Save CHF 100",
-      inv_avulsa: "Value per single session: CHF 150",
-      inv_total: "Total value (4 sessions): CHF 600",
-      inv_total_valor: "CHF 600",
-      inv_programa: "CHF 500",
-      inv_programa_label: "Special price for the complete program",
-      inv_sessao: "Each session in the program: CHF 125",
-      inv_sessao_curta: "CHF 125 per session",
-      inv_cmp_avulsa: "Single",
-      inv_cmp_programa: "In program",
-      inv_cmp_avulsa_valor: "CHF 150 / session",
-      trust_sessoes: "4 sessions",
-      trust_acomp: "Ongoing support",
-      pagamento_titulo: "Payment methods",
-      pagamento: ["CHF 500 upfront at the start of the program", "2 installments of CHF 250 (by prior agreement)"],
-      cta: "I want to start the Program",
-      cronograma_titulo: "Suggested schedule",
-      cronograma_obs: "The schedule is shown as a visual suggestion — dates are arranged individually with each client.",
-      sessoes: [
-        { titulo: "Session 1", desc: "Assessment, opening of the therapeutic process and start of treatment", icon: "psychology" },
-        { titulo: "Session 2", desc: "Energetic cleansing and emotional strengthening with Reiki", icon: "auto_awesome" },
-        { titulo: "Session 3", desc: "Energetic rebalance and mental reprogramming with Reiki", icon: "balance" },
-        { titulo: "Session 4", desc: "Harmonization, integration and closing of the first cycle", icon: "spa" }
-      ]
-    },
     local: {
       tagline: "Where to find us",
       title: "Where to find us",
-      presencial_titulo: "In-person attendance",
-      presencial: "Espaço Essência Coiffeur, Dübendorf — Switzerland",
       online_titulo: "Online attendance",
       online: "Available for any location via video call",
       domicilio_titulo: "Home attendance",
@@ -921,9 +599,7 @@ export const translations = {
       title: "What clients say",
       subtitle: "Real stories from those who allowed themselves to pause.",
       items: [
-        { quote: "The Reiki session with Daiane changed my perspective on daily stress. I feel renewed and with much more clarity." },
-        { quote: "The energetic soaps are a sacred ritual for me now. The quality of the herbs is visible in every detail." },
-        { quote: "The Kabbalah reading was a turning point. I was able to understand patterns that had blocked me for years." }
+        { quote: "The energetic soaps are a sacred ritual for me now. The quality of the herbs is visible in every detail." }
       ]
     },
     cta: {
@@ -935,15 +611,15 @@ export const translations = {
     },
     checkout: {
       title: "Start my journey with Daiane",
-      description: "Fill out the form below to get in touch. Daiane replies within 24 hours to arrange the details of your session or program.",
+      description: "Fill out the form below to get in touch. Daiane replies within 24 hours to arrange the details of your session.",
       form_name: "Full name",
       form_name_ph: "Your name",
       form_contact: "WhatsApp or email",
       form_contact_ph: "For Daiane to contact you and confirm",
       form_subject: "What are you looking for?",
-      form_subjects: ["Light and Essence Program (4 sessions)", "Single Reiki session", "Radionic Table", "Oracle Reading / Kabbalah", "Bath Therapy + Cleansing", "Products", "I have questions, I'd like to talk"],
+      form_subjects: ["Radionic Table", "Products", "I have questions, I'd like to talk"],
       form_preference: "Attendance preference",
-      form_preferences: ["In-person (Dübendorf)", "Online", "At home", "No preference"],
+      form_preferences: ["Online", "At home", "No preference"],
       form_message: "Message (optional)",
       form_message_ph: "Tell us a bit about what you are experiencing or what you seek in the session",
       submit_btn: "Send my request",
